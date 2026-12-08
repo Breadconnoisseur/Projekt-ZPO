@@ -2,3 +2,4 @@
 | :--- | :--- | :--- |
 | Struktura katalogów (`include/`, `src/`, `tests/`) | Gemini | Model doradził podział na moduły i nazwy plików; puste pliki utworzono ręcznie i zweryfikowano zgodność z założeniami projektu. |
 | `CMakeLists.txt`, `src/main.cpp` | Gemini | Wygenerowano konfigurację budowania CMake (biblioteka `intersection_core`, plik wykonywalny `symulator`, tymczasowy smoke-test `ctest` bez GoogleTest) oraz szkielet `src/main.cpp` (użyto bez zmian / zmodyfikowano); zweryfikowano poprawną kompilacją CMake. |
+| `include/entities/Vehicle.hpp`, `include/entities/VehicleTypes.hpp`, `src/entities/VehicleTypes.cpp` | Gemini | Wygenerowano abstrakcyjną klasę bazową `Vehicle` oraz klasy pochodne `Car`, `Bus` i `EmergencyVehicle` z obsługą wag priorytetów i flagą pojazdu uprzywilejowanego; zweryfikowano kompilacją CMake. |
